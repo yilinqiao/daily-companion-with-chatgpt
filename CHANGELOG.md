@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.40 — 2026-11-29
+
+- Morning and Evening now detect time-sensitive review or decision emails before automatic subscription deliveries, renewals, trial conversions, price changes and modification/opt-out deadlines. Surface the actual decision, deadline, amount and material changes; automatic payment alone is not a reason to suppress an unresolved review. Routine automatic notices without meaningful decisions remain quiet. No new provider dependency or account permission.
+- Updated shared rules, both workflows and BC-18. Static scenario review covers after-Morning arrival, next-Morning carry-forward, distinct cycles, automatic-payment precedents, explicit handling, missed deadlines, and both storage backends. No schema/data migration, new task or required prompt change; use normal approved compatible upgrade preserving private data and customizations. Scheduled detection never authorizes Ledger or external-account changes. Actual scheduled detection remains unverified; PR CI required before merge.
+
 ## 0.5.39 — 2026-11-27
 
 - Reduce repeated source-authority, workflow reconciliation, output-composition and approval guidance; simplify procedural wording in shared instructions, rules, artifacts, Morning/Evening and storage adapters. Keep existing document paths, module ownership, required inputs, setup, upgrade and task entrypoints. No new features, schema/data migration, backend switch or required task change. Existing installations use the normal approved compatible rule upgrade, preserving personal customizations and state.

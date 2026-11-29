@@ -36,7 +36,7 @@ Do not confuse recurring-series masters/occurrences or cross-calendar copies sol
 
 ### 2.2 Gmail
 
-Use current Gmail to update evidence for existing issues and Morning candidates. Classify Gmail meaning/candidate status only through `rules.md`; Gmail retrieval remains independent of Calendar approval/availability.
+Use current Gmail to update evidence for existing issues and Morning candidates, including newly received time-sensitive review/decision notices under `rules.md`. Classify Gmail meaning/candidate status only through `rules.md`; Gmail retrieval remains independent of Calendar approval/availability.
 
 ### 2.3 Ledger-first reconciliation
 

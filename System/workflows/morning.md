@@ -34,7 +34,7 @@ Classify Calendar meaning, action eligibility and evidence only through `policie
 
 ### 2.2 Gmail
 
-Morning is not an inbox digest. Classify Gmail meaning/action eligibility only through `rules.md`. Omit routine low-signal or previously handled unchanged mail even if found again in the rolling search window; consolidate issues and prefer targeted reads.
+Morning is not an inbox digest. Classify Gmail meaning/action eligibility only through `rules.md`. Include targeted coverage of time-sensitive review/decision notices under that policy, not just payment or reply requests. Omit routine low-signal or previously handled unchanged mail even if found again in the rolling search window; consolidate issues and prefer targeted reads.
 
 When Gmail is approved, pass the selected Gmail result/status into the Daily Briefing according to the required artifact schema in `policies/artifacts.md`.
 

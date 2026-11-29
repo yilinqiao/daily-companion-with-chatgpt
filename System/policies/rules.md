@@ -68,6 +68,7 @@ Gmail is evidence, not a task list.
 - Concrete unresolved ACTION → eligible `Action`.
 - Genuine unresolved external dependency → eligible `Waiting`.
 - FYI → context only.
+- **Time-sensitive review/decision notices**: when inaction may result in a charge, commitment or loss of a meaningful choice (e.g. subscription delivery review, automatic renewal, trial-to-paid conversion, price change, cancellation/modification/opt-out deadline), treat unresolved review as Action even if payment is automatic. Surface the decision, actual deadline (do not guess a cutoff time), amount and material changes when known, with source link. Search relevant approved mail for these notices and inspect the body when needed; do not dismiss by sender, category, automatic payment or generic subject. Reconcile each distinct cycle/deadline; a routine automatic-payment precedent alone does not settle a review decision. Keep visible while unresolved, including approaching deadlines; close only on explicit handling or reliable evidence the specific decision is resolved. A passed deadline is not completion: reassess available options/actual state. Honor explicit user handling preferences and suppress routine automatic notices without a meaningful review decision.
 - Read/unread state, lost prominence, search-window disappearance or silence is never resolution.
 
 ### Reconciliation precedence

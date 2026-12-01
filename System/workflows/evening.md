@@ -92,6 +92,8 @@ Keep evidence bookkeeping internal. Calendar alone: ask if it happened when mate
 
 For Notion, prepare one complete provisional Diary-first Memory using only supported evidence and the artifact schema. With verified autosave consent, auto-save and verify it under storage/notion.md. Display the same complete user-visible body in ordinary chat, in the same order, without omissions or regeneration; no separate summary or editable approval preview. Put verified URL/status outside the body. If auto-save fails or is unauthorized, show the full safe draft with an honest unsaved notice outside the body. Defer the editable approval preview until after answers. GitHub is read-only and retains its conversational check-in and interactive save after answers.
 
+Before the three general questions, display a separate **Proposed Action Ledger Changes** section outside the saved Memory/check-in body on both backends, even before answers. Show every concrete inferred ADD / UPDATE / MOVE / CLOSE / REOPEN, affected item, specific proposed change, known dates and concise evidence/link; ask minimal clarification for ambiguous outcomes. Do not bury proposals in diary Carry Forward or defer their presentation until answers. If no changes are warranted after complete reconciliation, say so briefly; if Ledger coverage is incomplete, report the gap rather than claim none. No scheduled Ledger writes or approval panel. After answers, reconcile all outstanding proposals against fresh Ledger evidence and seek separate interactive approval under §5.
+
 Then ask these three general questions:
 
 Feelings, worries or personal reflections may be shared through question 3; do not add a required fourth question.

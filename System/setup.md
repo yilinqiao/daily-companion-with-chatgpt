@@ -116,7 +116,7 @@ Substitute actual private identifiers, never placeholders. Notion prompts pin ex
 
 ### Morning Companion task instruction
 
-For Notion, first fetch the pinned private System instructions alone, then the pinned Notion storage adapter alone; follow the System document retrieval rule and fetch each remaining required System page separately. Run Morning Companion from the configured private workflows/morning.md. Follow its current artifact and storage rules, including fresh-read before interactive writes. Resolve the date and execute the complete workflow under current System rules. Report unresolved blockers and actual save status.
+For Notion, first fetch the pinned private System instructions alone, then the pinned Notion storage adapter alone; follow the System document retrieval rule and fetch each remaining required System page separately. Run Morning Companion from the configured private workflows/morning.md. Follow its current artifact and storage rules, including fresh-read before interactive writes. Resolve the date and execute the complete workflow under current System rules. Report unresolved blockers and actual save status. For scheduled Morning runs on Notion, when persisted autosave consent is verified, use the authorized initial Notion auto-save flow without requesting additional approval. If blocked, report the specific reason. Ledger approval remains independent. GitHub scheduled runs remain read-only.
 
 ### Evening Companion task instruction
 

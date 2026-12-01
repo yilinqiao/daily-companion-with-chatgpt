@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.41 — 2026-12-01
+
+- Restore explicit Proposed Action Ledger Changes in the initial Evening check-in, before the three standard questions and outside the saved Daily Memory. Show concrete ADD, UPDATE, MOVE, CLOSE and REOPEN proposals with evidence and known dates; ask about uncertain outcomes. Say when a complete reconciliation finds no changes, or disclose incomplete coverage. Do not defer visibility until the user answers. After answers reconcile against fresh Ledger state and request separate interactive approval; no scheduled Ledger writes.
+- Updated Evening workflow and BC-19; reviewed BC-08/09/10/12/18/19 for Notion full-body parity, GitHub read-only check-in, new actions, changed due dates, ambiguous outcomes, empty/incomplete Ledger, no reply and independent approval. No schema/data migration, new task, required prompt change or altered permission; normal approved compatible upgrade preserves private history and customizations. Static scenario review; real scheduled behavior remains unverified. PR CI required before merge.
+
 ## 0.5.40 — 2026-11-29
 
 - Morning and Evening now detect time-sensitive review or decision emails before automatic subscription deliveries, renewals, trial conversions, price changes and modification/opt-out deadlines. Surface the actual decision, deadline, amount and material changes; automatic payment alone is not a reason to suppress an unresolved review. Routine automatic notices without meaningful decisions remain quiet. No new provider dependency or account permission.

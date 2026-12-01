@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.42 — 2026-12-02
+
+- Clarify the canonical Morning Scheduled Task prompt in `System/setup.md`: when Notion standing autosave consent is verified, complete the authorized initial Briefing save and readback without asking for additional approval; report specific blockers and keep Ledger approval independent. GitHub scheduled runs remain read-only. No change to runtime save rules or source permissions.
+- `System/upgrade.md` points existing users to the setup prompt for a separately approved in-place task update; BC-20 records the behavior. Reviewed BC-08/10/11/13/17/19/20, including missing consent, duplicate/conflicting identity, write/readback failure, pending Ledger proposals and both storage backends. No new task, data/schema migration or changed permissions. Static scenario review; actual scheduled behavior remains unverified. PR CI required before merge.
+
 ## 0.5.41 — 2026-12-01
 
 - Restore explicit Proposed Action Ledger Changes in the initial Evening check-in, before the three standard questions and outside the saved Daily Memory. Show concrete ADD, UPDATE, MOVE, CLOSE and REOPEN proposals with evidence and known dates; ask about uncertain outcomes. Say when a complete reconciliation finds no changes, or disclose incomplete coverage. Do not defer visibility until the user answers. After answers reconcile against fresh Ledger state and request separate interactive approval; no scheduled Ledger writes.

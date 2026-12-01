@@ -25,6 +25,10 @@ A version-specific Update now click or equivalent explicit reply to an adequate 
 
 Compare current private and latest public rules directly; use a historical baseline only if already available and genuinely useful, never as a prerequisite. Source-owned rules, setup, selected adapter and docs may be merged; preserve customizations, profile settings/consents, Daily history and original Calendar linkage, all Ledger cards/rows/IDs/order/metadata and schemas/views. Preserve Extra history and state except explicit approved migration. Don't overwrite same-named personal files or delete upstream-removed private content without specific approval. Review actual existing task prompts against current minimal templates, including all three Evening fallback questions; propose only necessary changes, separately approved, preserve title/times/timezone/paused state/notification preferences. Existing installations are **not** silently given a new task; offer new tasks separately with explicit task-activation approval. Never rerun setup.
 
+### v0.5.42 Morning auto-save task reminder
+
+- For existing Notion installations with verified standing autosave consent, compare the Morning task prompt with the current setup template and offer a separately approved targeted prompt addition if missing: use the authorized initial Notion auto-save without additional approval, report specific blockers, and keep Ledger approval independent. Preserve task identity, conversation, schedule, timezone, paused/enabled state, notification preferences and all existing safety/consent rules. GitHub remains scheduled read-only; do not add Notion write authorization to GitHub tasks. No new task or data/schema migration. Actual scheduled saves require observed verification.
+
 ### v0.5.38 Concise update notice
 
 - Refresh the private upgrade guide. Watch continues to use its existing task, profile and §0; a prompt that explicitly forbids reading notes should be aligned through the approved task-update protocol. No new task, schema or data migration. Existing approval boundaries and private state are preserved.

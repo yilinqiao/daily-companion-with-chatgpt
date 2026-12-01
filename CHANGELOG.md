@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.42 — 2026-12-02
+
+- Explicitly remind new Notion Morning tasks to perform the already authorized initial Daily Briefing auto-save when standing consent is verified, without additional Daily approval, and report specific blockers. Ledger approval remains independent; GitHub scheduled runs remain read-only. No new write permission or change to safe-save rules.
+- Updated setup task template, upgrade guidance and BC-20; reviewed BC-10/11/13/17/19/20 for consent, exact-date identity, readback, independent approvals, failure and both backends. Existing Notion users may separately approve a targeted existing Morning prompt repair; no task recreation, schema/data migration or new dependency. Static scenario review; actual scheduled saves remain unverified. PR CI required before merge.
+
 ## 0.5.41 — 2026-12-01
 
 - Restore explicit Proposed Action Ledger Changes in the initial Evening check-in, before the three standard questions and outside the saved Daily Memory. Show concrete ADD, UPDATE, MOVE, CLOSE and REOPEN proposals with evidence and known dates; ask about uncertain outcomes. Say when a complete reconciliation finds no changes, or disclose incomplete coverage. Do not defer visibility until the user answers. After answers reconcile against fresh Ledger state and request separate interactive approval; no scheduled Ledger writes.

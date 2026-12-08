@@ -52,7 +52,7 @@ Follow artifacts.md and the selected storage adapter. Notion Morning and Evening
 - Prefer targeted retrieval using relevant names, aliases, projects and topics; avoid broad workspace/vault ingestion.
 - Disclose material source limitations.
 
-Retry transient reads only when useful; retain successful results and continue authorized steps. Missing required rules or unresolved identity blocks writes. Follow the storage adapter for write recovery. Report concrete blockers and actual save status; retain safe drafts and Evening's three questions.
+Retry transient reads only when useful; retain successful results and continue authorized steps. Missing required rules, unresolved target date or storage identity, or absent write authorization blocks affected writes. Unverified Gmail/Calendar account scope or incomplete external-source coverage alone does not block otherwise authorized Daily saves; exclude unverified evidence and disclose material gaps. Follow the storage adapter for write recovery. Report concrete blockers and actual save status; retain safe drafts and Evening's three questions.
 
 ## Notion System document retrieval
 

@@ -16,6 +16,8 @@ This is the entrypoint for maintaining the canonical public template `yilinqiao/
 
 ## Every public update
 
+- When changes originate in a private Live installation or a future consolidation, compare both current feature registries and actual rule owners in both directions against the previous public release. Classify differences as shared, backend-specific, private customization, intentionally retired, missing or unverified. Preserve all existing public behaviors unless explicitly retired; do not treat a shorter Live document as a complete replacement. Record unresolved differences and the scope of verification before publishing. Do not copy private configuration or content into the public source; no extra runtime dependency.
+
 - Change the requested rules and their routing together. Keep setup, runtime entrypoints and user documentation consistent.
 - Bump root `VERSION` and add a dated `CHANGELOG.md` entry containing actual user-visible changes, affected files, migrations, limitations and verification. Do not change previously released behaviour under the same version. Stage related files in a branch, then squash-merge a complete, tested release into `main`.
 - Check whether `System/upgrade.md` needs a new migration: list old/new formats, preserve configuration/cards/history/customizations, describe authorized fields and handle partial failure. If no migration is needed, say so in the release entry. Maintain the upgrade entrypoint and its links even for a small rule edit.

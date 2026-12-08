@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.43 — 2026-12-08
+
+- Gmail and Google Calendar use verified authenticated email addresses or existing stable account IDs; internal profile IDs are no longer mandatory. Google Calendar primary identity is sufficient for Calendar; a message recipient alone is not proof of authenticated Gmail identity. Preserve explicit multi-account consent, exclusions, provenance, deduplication and honest coverage reporting. No Notion Calendar connector requirement.
+- External-source identity/access gaps alone no longer block an otherwise authorized Notion initial Daily save. Unverified evidence is excluded; target/date/consent/readback and duplicate safeguards remain. GitHub scheduled remains read-only; no scheduled Ledger or external-account writes. Existing account lists remain compatible; missing/unmatched scope requires interactive verification and approval, not an automatic expansion. No schema or task migration.
+- Updated setup, instructions, rules, Notion storage, upgrade, maintenance, README, getting-started, BC-04/17 and static regression sentinels. Maintenance now requires two-way feature comparison before Live-to-template consolidation. Reviewed BC-01/04/07/08/10/11/17/20 for verified email without internal ID, unavailable account, unapproved account, missing consent, exact event linkage and safe partial Daily save; runtime onboarding and scheduled access remain unverified. PR CI required before merge.
+
 ## 0.5.42 — 2026-12-02
 
 - Clarify the canonical Morning Scheduled Task prompt in `System/setup.md`: when Notion standing autosave consent is verified, complete the authorized initial Briefing save and readback without asking for additional approval; report specific blockers and keep Ledger approval independent. GitHub scheduled runs remain read-only. No change to runtime save rules or source permissions.

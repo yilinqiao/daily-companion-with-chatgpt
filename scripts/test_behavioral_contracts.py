@@ -62,6 +62,14 @@ class BehavioralContracts(unittest.TestCase):
         for path in ('System/setup.md', 'README.md', 'docs/setup-guide.html'):
             self.require(path, 'compact current-stage header', 'thin five-segment progress bar')
 
+    def test_email_account_scope_and_independent_daily_save(self):
+        self.require('System/setup.md', 'authenticated email address', 'a stable authenticated profile ID is optional')
+        self.require('System/policies/rules.md', 'Email is sufficient', 'message recipient addresses alone', 'Never silently select a default', 'External source gaps alone do not block otherwise authorized Daily saves')
+        self.require('System/instructions.md', 'storage identity', 'incomplete external-source coverage alone does not block otherwise authorized Daily saves')
+        self.require('System/storage/notion.md', 'External source gaps alone do not block', 'No overwrite on replay')
+        self.require('System/upgrade.md', 'No mandatory conversion, renamed keys or schema bump')
+        self.require('System/maintenance.md', 'both current feature registries', 'in both directions')
+
     def test_maintenance_registry(self):
         self.require('System/maintenance.md', 'docs/BEHAVIORAL_CONTRACTS.md')
         registry = (ROOT / 'docs/BEHAVIORAL_CONTRACTS.md').read_text()
